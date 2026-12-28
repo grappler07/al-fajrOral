@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Аль Фаджр — гостиница в Уральске</title>
+<meta name="description" content="Аль Фаджр в Уральске: отдельные номера с санузлом и общие комнаты, цены и условия проживания.">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="site"><div class="wrap">
+  <a href="#top" class="logo">АЛЬ ФАДЖР<small>ГОСТИНИЦА</small></a>
+  <nav class="menu"><a href="#top">Главная</a><a href="#rooms">Номера</a><a href="#rules">Условия</a><a href="#contacts">Контакты</a></nav>
+  <button class="burger" aria-label="Меню"><span></span><span></span><span></span></button>
+</div></header>
+
+<main id="home">
+<section class="hero" id="top"><div class="wrap">
+  <p class="eyebrow" style="justify-content:center;color:var(--gold)">Добро пожаловать</p>
+  <h1>Аль <span>Фаджр</span></h1>
+  <div class="divider"></div>
+  <p>Отдельные номера с санузлом и душем, номера для пары и места в общих комнатах. Чистота, спокойствие и работа круглосуточно.</p>
+  <div class="btns"><a href="#rooms" class="btn">Смотреть номера</a><a href="#rules" class="btn ghost">Условия проживания</a></div>
+  <p class="addr">Г. УРАЛЬСК · УЛ. КУРМАНГАЗЫ 212/2</p>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Номера</p><h2>Популярные номера</h2><p>Цены указаны за номер или за место.</p></div>
+  <div class="grid" id="featured"></div>
+</div></section>
+
+<section class="sec" id="rooms"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Каталог</p><h2>Все номера</h2><p>Сравните номера по вместимости и цене. Нажмите на номер, чтобы увидеть подробности.</p></div>
+  <div class="toolbar">
+    <div class="seg"><button class="on" data-filter="all">Все</button><button data-filter="private">Отдельные</button><button data-filter="shared">Общие</button></div>
+    <div style="display:flex;gap:14px;align-items:center"><span class="count" id="count"></span>
+    <select id="sort" aria-label="Сортировка"><option value="num">По номеру</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option></select></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p id="empty" hidden style="text-align:center;color:var(--muted);padding:40px">Номеров по этому фильтру нет.</p>
+</div></section>
+
+<section class="sec alt"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Галерея</p><h2>Наши номера в фото</h2><p>Нажмите на фото, чтобы увеличить.</p></div>
+  <div class="gal-grid" id="gallery"></div>
+</div></section>
+
+<section class="sec" id="rules"><div class="wrap">
+  <div class="sec-head reveal"><p class="eyebrow">Условия</p><h2>Правила проживания</h2><p>Пожалуйста, ознакомьтесь с правилами до заселения.</p></div>
+  <div class="rules" id="rules-list"></div>
+</div></section>
+</main>
+
+<section id="roomView" class="room-view" hidden><div class="wrap">
+  <a href="#rooms" class="crumbs">← Все номера</a>
+  <div id="detail" class="detail"></div>
+  <div class="nav2" id="pn"></div>
+  <div class="more"><p class="eyebrow" style="margin-bottom:24px">Похожие номера</p><div class="grid" id="similar"></div></div>
+</div></section>
+
+<footer id="contacts"><div class="wrap"><div class="foot">
+  <div><h4>Аль Фаджр</h4><p>г. Уральск, ул. Курмангазы 212/2</p><p>Работаем круглосуточно</p></div>
+  <div><h4>Контакты</h4><p><a href="tel:+77475755282">+7 747 575 52 82</a></p><a class="wa" href="https://wa.me/77475755282" target="_blank" rel="noopener">Написать в WhatsApp</a></div>
+  <div><h4>Разделы</h4><p><a href="#top">Главная</a></p><p><a href="#rooms">Все номера</a></p><p><a href="#rules">Условия проживания</a></p></div>
+</div><div class="copy">© 2026 Аль Фаджр. Все права защищены.</div></div></footer>
+<script src="app.js"></script>
+</body></html>
